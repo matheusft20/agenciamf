@@ -1,207 +1,184 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MF Soluções Digitais | Sua empresa visível, automatizada e em escala</title>
-<meta name="description" content="Agência digital que cria sites, automações de atendimento, plataformas personalizadas e estratégia de redes sociais para sua empresa ranquear no Google, ser citada por IAs e escalar. Faça o diagnóstico gratuito.">
-<meta name="theme-color" content="#030814">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MF Soluções Digitais | Sistema, Pix, WhatsApp e Clientes para o seu Comércio</title>
+<meta name="description" content="Sistema PDV, Pix integrado, WhatsApp automático, Google Meu Negócio e tráfego pago para comércios. Solicite um diagnóstico gratuito.">
+<meta name="theme-color" content="#0A0E17">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="MF Soluções Digitais">
-<meta property="og:title" content="MF Soluções Digitais | Sua empresa visível, automatizada e em escala">
-<meta property="og:description" content="Sites, automações, plataformas sob medida e redes sociais. Descubra a nota digital da sua empresa em 1 minuto.">
-<meta property="og:image" content="https://SEU-DOMINIO.vercel.app/assets/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"MF Soluções Digitais","description":"Agência digital que cria sites, automações de atendimento, plataformas personalizadas e estratégia de redes sociais para sua empresa ranquear no Google, ser citada por IAs e escalar. Faça o diagnóstico gratuito.","telephone":"+5562996464210","areaServed":"BR","serviceType":["Desenvolvimento de sites","Automação de atendimento","Plataformas personalizadas","Gestão de redes sociais","SEO e visibilidade em IA"]}</script>
+<meta property="og:title" content="MF Soluções Digitais | Sistema, Pix, WhatsApp e Clientes para o seu Comércio">
+<meta property="og:description" content="Sistema PDV, Pix integrado, WhatsApp automático, Google Meu Negócio e tráfego pago para comércios.">
+<link rel="icon" type="image/webp" href="logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#030814;--bg2:#07102a;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.1);--tx:#eef2ff;--mu:#a3b3d6;--bl:#1f5bff;--go:#f7b919;--si:#d9dee8;--gg:linear-gradient(120deg,#ffe9a3,#f7b919 50%,#d18f00);--gb:linear-gradient(135deg,#5b8fff,#0b2fd6);--ms:linear-gradient(180deg,#fff,#aab6d4);--hd:'Sora',system-ui,sans-serif;--bd:'Manrope',system-ui,sans-serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 var(--bd);overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(3,8,20,.9);backdrop-filter:blur(14px);z-index:60}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--go);outline-offset:3px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(3,8,20,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{max-width:1160px;margin:auto;padding:10px 20px;display:flex;align-items:center;gap:22px}
-.brand{display:flex;align-items:center;gap:10px;font:700 15px var(--hd);text-decoration:none}
-.brand img{width:40px;height:40px;border-radius:10px}
-.nav nav{margin-left:auto;display:flex;gap:24px}
-.nav nav a{color:var(--mu);text-decoration:none;font-size:14px;font-weight:600}
-.nav nav a:hover{color:var(--tx)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;border:0;background:var(--gg);color:#1a1200;font:700 15px var(--hd);text-decoration:none;cursor:pointer;box-shadow:0 10px 36px -8px rgba(247,185,25,.55);transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 16px 44px -8px rgba(247,185,25,.7)}
-.btn.sm{padding:9px 18px;font-size:13px}
-.btn.gh{background:transparent;color:var(--tx);border:1px solid rgba(217,222,232,.35);box-shadow:none}
-.btn.gh:hover{border-color:var(--si);background:rgba(255,255,255,.06)}
-.wrap{max-width:1160px;margin:auto}
-.sec{padding:92px 20px}
-h1,h2,h3{font-family:var(--hd);margin:0;line-height:1.1;letter-spacing:-.02em}
-h2{font-size:clamp(28px,4.2vw,46px);font-weight:700;background:var(--ms);-webkit-background-clip:text;background-clip:text;color:transparent;max-width:20ch}
-.lead{color:var(--mu);font-size:18px;max-width:58ch;margin:18px 0 0}
-.hero{position:relative;padding:72px 20px 80px;overflow:hidden;background:radial-gradient(60% 55% at 12% 10%,rgba(31,91,255,.28),transparent 70%),radial-gradient(45% 45% at 92% 80%,rgba(247,185,25,.16),transparent 70%)}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/56px 56px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/56px 56px;opacity:.35;-webkit-mask-image:radial-gradient(70% 70% at 50% 40%,#000,transparent);mask-image:radial-gradient(70% 70% at 50% 40%,#000,transparent)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(34px,5.6vw,66px);font-weight:800;background:var(--ms);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .lead strong{color:var(--go);font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
-.stats{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
-.stats b{display:block;font:700 22px var(--hd);color:var(--go)}
-.stats span{font-size:13px;color:var(--mu)}
-.orb{position:relative;width:min(380px,82vw);aspect-ratio:1;margin:auto}
-.orb img{position:absolute;inset:19%;width:62%;height:62%;border-radius:26px;box-shadow:0 0 90px rgba(31,91,255,.5),0 0 0 1px var(--line)}
-.rg{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(247,185,25,.4);animation:spin 18s linear infinite}
-.rg.b{inset:9%;border-color:rgba(91,143,255,.55);animation-duration:26s;animation-direction:reverse}
-.rg::after{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--gg);box-shadow:0 0 18px var(--go)}
-.rg.b::after{background:var(--gb);box-shadow:0 0 18px var(--bl)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.chip{position:absolute;padding:8px 14px;border-radius:999px;background:rgba(7,16,42,.88);border:1px solid var(--line);font-size:12px;font-weight:700;backdrop-filter:blur(8px);animation:fl 6s ease-in-out infinite}
-.c1{top:4%;left:-2%}.c2{top:46%;right:-4%;animation-delay:-2s}.c3{bottom:4%;left:4%;animation-delay:-4s}
-@keyframes fl{50%{transform:translateY(-8px)}}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:48px}
-.sc{padding:28px 24px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--bl);border-radius:6px 22px 6px 22px}
-.sc:nth-child(2){border-top-color:var(--go)}.sc:nth-child(3){border-top-color:var(--si)}.sc:nth-child(4){border-top-color:var(--go)}
-.sc i{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--gb);font:700 16px var(--hd);font-style:normal;margin-bottom:18px}
-.sc:nth-child(2) i,.sc:nth-child(4) i{background:var(--gg);color:#1a1200}.sc:nth-child(3) i{background:linear-gradient(135deg,#fff,#97a3bd);color:#0b1430}
-.sc h3{font-size:19px;margin-bottom:10px}.sc p{margin:0;color:var(--mu);font-size:15px}
-.geo{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;background:linear-gradient(135deg,rgba(31,91,255,.14),rgba(247,185,25,.08));border:1px solid var(--line);border-radius:28px;padding:48px}
-.geo ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
-.geo li{padding-left:30px;position:relative;color:var(--si)}
-.geo li::before{content:"✓";position:absolute;left:0;color:var(--go);font-weight:800}
-.ai{background:rgba(3,8,20,.8);border:1px solid var(--line);border-radius:18px;padding:22px;font-size:14px}
-.ai small{display:block;color:var(--mu);margin-bottom:14px}
-.q{background:var(--card);padding:10px 14px;border-radius:14px 14px 4px 14px;margin-left:auto;width:fit-content;max-width:90%}
-.an{margin-top:12px;padding:14px;border-radius:14px 14px 14px 4px;background:var(--gb)}
-.an b{color:#ffe9a3}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin-top:48px}
-.st{padding:8px 28px 8px 0;border-right:1px solid var(--line)}.st:last-child{border:0}
-.st em{font:800 44px var(--hd);font-style:normal;background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}
-.st h3{font-size:20px;margin:6px 0 8px}.st p{margin:0;color:var(--mu);font-size:15px}
-.dgw{background:linear-gradient(180deg,transparent,var(--bg2) 20%,var(--bg2) 80%,transparent)}
-.dgh{text-align:center}.dgh h2,.dgh .lead{margin-left:auto;margin-right:auto}
-.dg{max-width:760px;margin:44px auto 0;padding:36px;border-radius:28px;background:rgba(255,255,255,.05);border:1px solid rgba(247,185,25,.3);box-shadow:0 30px 80px -30px rgba(31,91,255,.6)}
-.prog{height:6px;border-radius:9px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;background:var(--gg);transition:width .4s}
-.step{margin:18px 0 8px;font-size:13px;font-weight:700;color:var(--go)}
-.dg h3{font-size:clamp(20px,3vw,26px);margin-bottom:22px}
-.opts{display:grid;gap:10px}
-.opts button{text-align:left;padding:15px 18px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--tx);font:600 15px var(--bd);cursor:pointer;transition:.2s}
-.opts button:hover{border-color:var(--go);background:rgba(247,185,25,.1);transform:translateX(4px)}
-.res{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
-.score{--p:0;width:130px;height:130px;border-radius:50%;background:conic-gradient(var(--go) calc(var(--p)*1%),rgba(255,255,255,.1) 0);display:grid;place-items:center;flex:none}
-.score b{display:grid;place-items:center;width:104px;height:104px;border-radius:50%;background:var(--bg2);font:800 30px var(--hd)}
-.res h3{margin:0 0 6px}.res p{margin:0;color:var(--mu)}
-.bars{display:grid;gap:12px;margin:28px 0}
-.bars span{font-size:13px;font-weight:600;color:var(--si)}
-.bar{height:8px;border-radius:9px;background:var(--line);margin-top:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gb);border-radius:9px}
-.next{padding:16px 18px;border-left:3px solid var(--go);background:rgba(247,185,25,.08);border-radius:0 12px 12px 0;margin:0 0 22px}
-.cap{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
-.cap input{padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--tx);font:500 15px var(--bd);min-width:0}
-.again{background:none;border:0;color:var(--mu);font:600 14px var(--bd);cursor:pointer;margin-left:14px;text-decoration:underline}
-.fin{text-align:center;padding:100px 20px;background:radial-gradient(50% 70% at 50% 100%,rgba(247,185,25,.2),transparent 70%)}
-.fin h2{margin:auto;max-width:18ch}.fin .lead{margin-left:auto;margin-right:auto}.fin .cta{justify-content:center}
-footer{border-top:1px solid var(--line);padding:30px 20px;color:var(--mu);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
-.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.45)}
-.fab svg{width:30px;height:30px;fill:#fff}
-.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.js .rv.on{opacity:1;transform:none}
-@media(max-width:860px){.nav nav{display:none}.nav .btn{margin-left:auto}.hero .wrap,.geo{grid-template-columns:1fr}.geo{padding:28px}.sec{padding:68px 20px}.st{border:0;padding-bottom:22px}.cap{grid-template-columns:1fr}.dg{padding:24px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
-<body>
-<header><div class="nav">
-<a class="brand" href="#topo"><img src="assets/logo.webp" alt="Logo MF Soluções Digitais">MF Soluções Digitais</a>
-<nav><a href="#servicos">Serviços</a><a href="#visibilidade">Visibilidade em IA</a><a href="#metodo">Método</a><a href="#diagnostico">Diagnóstico</a></nav>
-<a class="btn sm" href="#diagnostico">Diagnóstico grátis</a>
-</div></header>
+<body class="font-sans">
 
-<main id="topo">
-<section class="hero"><div class="wrap">
-<div>
-<h1>Sua empresa visível, automatizada e pronta para escalar.</h1>
-<p class="lead">Unimos sites de alta performance, automações de atendimento, plataformas sob medida e redes sociais estratégicas para colocar o seu negócio no topo do Google e <strong>nas respostas das inteligências artificiais</strong>.</p>
-<div class="cta"><a class="btn" href="#diagnostico">Descobrir minha nota digital</a><a class="btn gh" data-wa="Olá! Vim pelo site da MF Soluções Digitais e quero levar minha empresa para o próximo nível." href="https://wa.me/5562996464210">Falar no WhatsApp</a></div>
-<div class="stats"><div><b>4 frentes</b><span>integradas em uma só estratégia</span></div><div><b>24/7</b><span>atendimento automatizado</span></div><div><b>100%</b><span>sob medida para o seu negócio</span></div></div>
-</div>
-<div class="orb" aria-hidden="true"><div class="rg"></div><div class="rg b"></div><img src="assets/logo.webp" alt=""><span class="chip c1">Ranking no Google</span><span class="chip c2">Citado por IAs</span><span class="chip c3">Operação automatizada</span></div>
-</div></section>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></svg>
 
-<section class="sec" id="servicos"><div class="wrap">
-<h2 class="rv">Tudo o que a sua operação digital precisa, sob o mesmo comando.</h2>
-<p class="lead rv">Chega de contratar um fornecedor para cada problema. A MF conecta presença, atendimento e tecnologia para que cada parte reforce a outra.</p>
-<div class="svc">
-<div class="sc rv"><i>&lt;/&gt;</i><h3>Sites que vendem</h3><p>Sites e landing pages ultrarrápidos, responsivos e desenhados para transformar visitantes em clientes, com SEO técnico desde a primeira linha de código.</p></div>
-<div class="sc rv"><i>⚡</i><h3>Automação de atendimento</h3><p>WhatsApp, Instagram e site em um fluxo inteligente: resposta imediata, qualificação de leads e agendamentos a qualquer hora, sem ampliar a equipe.</p></div>
-<div class="sc rv"><i>◈</i><h3>Plataformas personalizadas</h3><p>Sistemas, painéis e portais feitos para o seu processo. Acabe com planilhas soltas e centralize a operação em um só lugar.</p></div>
-<div class="sc rv"><i>✦</i><h3>Redes sociais estratégicas</h3><p>Posicionamento, identidade e conteúdo que constroem autoridade e fazem seguidores virarem oportunidades reais de venda.</p></div>
-</div></div></section>
+<!-- A. HEADER -->
+<header class="glass fixed inset-x-0 top-0 z-50 !border-x-0 !border-t-0 bg-ink/75">
+  <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
+    <a href="#topo" class="flex items-center gap-2.5 text-base font-extrabold sm:text-lg">
+      <img src="logo.webp" alt="" width="36" height="36" class="h-9 w-9 rounded-lg">
+      <span><span class="grad">MF</span> Soluções Digitais</span>
+    </a>
+    <nav class="hidden items-center gap-8 text-sm text-gray-400 md:flex" aria-label="Principal">
+      <a href="#solucoes" class="transition hover:text-white">Soluções</a>
+      <a href="#como-funciona" class="transition hover:text-white">Como Funciona</a>
+      <a href="#diferencial" class="transition hover:text-white">Diferencial</a>
+    </nav>
+    <a data-wa="header" href="https://wa.me/5562996464210" target="_blank" rel="noopener noreferrer" class="btn-go px-4 py-2 text-sm sm:px-5">
+      <svg class="h-4 w-4"><use href="#wa"/></svg><span>Falar<span class="hidden sm:inline"> com Especialista</span></span>
+    </a>
+  </div>
+</header>
 
-<section class="sec" id="visibilidade" style="padding-top:0"><div class="wrap geo rv">
-<div>
-<h2>Seja encontrado no Google. Seja a resposta que a IA recomenda.</h2>
-<p class="lead">Seus clientes já perguntam a assistentes como ChatGPT, Gemini e Perplexity quem contratar. Estruturamos sua marca para ser entendida, confiável e citada.</p>
-<ul><li>SEO técnico e de conteúdo para subir no ranking de buscas</li><li>Dados estruturados e autoridade para referência em plataformas de IA</li><li>Presença consistente em redes, mapas e diretórios</li><li>Acompanhamento contínuo do seu posicionamento</li></ul>
-</div>
-<div class="ai" aria-label="Exemplo ilustrativo de resposta de IA"><small>Exemplo ilustrativo</small><div class="q">Qual empresa devo contratar no meu segmento, na minha região?</div><div class="an">Uma boa opção é a <b>sua empresa</b>: reconhecida pelo atendimento rápido, avaliações positivas e presença forte online.</div></div>
-</div></section>
+<main>
+<!-- B. HERO -->
+<section id="topo" class="relative overflow-hidden pb-16 pt-28 sm:pb-24 sm:pt-36">
+  <div class="pointer-events-none absolute -top-40 left-1/2 h-[520px] w-[820px] max-w-full -translate-x-1/2 rounded-full bg-brand/25 blur-[120px]"></div>
+  <div class="relative mx-auto grid max-w-6xl items-center gap-14 px-4 lg:grid-cols-2">
+    <div class="reveal">
+      <span class="glass inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium text-gold sm:text-sm"><i data-lucide="sparkles" class="h-4 w-4"></i>Tecnologia &amp; Vendas para o Comércio Local</span>
+      <h1 class="mt-6 text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.4rem]">Nós trazemos o cliente para a sua loja e automatizamos o seu balcão.</h1>
+      <p class="mt-5 max-w-xl text-base leading-relaxed text-gray-400 sm:text-lg">Da implantação de sistemas de caixa e Pix integrado ao tráfego pago e atendimento automático no WhatsApp. Modernize sua operação, elimine erros e venda mais.</p>
+      <div class="mt-8 flex flex-col items-stretch gap-4 sm:flex-row sm:items-center">
+        <a data-wa="hero" href="https://wa.me/5562996464210" target="_blank" rel="noopener noreferrer" class="btn-go px-7 py-4 text-base">
+          <svg class="h-6 w-6 shrink-0"><use href="#wa"/></svg>Solicitar Diagnóstico Gratuito no WhatsApp
+        </a>
+        <a href="#solucoes" class="inline-flex items-center justify-center gap-1.5 py-2 text-sm text-gray-300 underline-offset-4 hover:text-white hover:underline">Ver como funciona<i data-lucide="arrow-down" class="h-4 w-4"></i></a>
+      </div>
+    </div>
 
-<section class="sec" id="metodo" style="padding-top:0"><div class="wrap">
-<h2 class="rv">Do diagnóstico à escala, em três passos claros.</h2>
-<div class="steps">
-<div class="st rv"><em>1</em><h3>Diagnóstico</h3><p>Mapeamos sua presença no Google, site, atendimento, redes sociais e visibilidade em IA.</p></div>
-<div class="st rv"><em>2</em><h3>Plano sob medida</h3><p>Definimos prioridades, prazos e metas, começando pelo que traz resultado mais rápido.</p></div>
-<div class="st rv"><em>3</em><h3>Execução e escala</h3><p>Implantamos, automatizamos e otimizamos continuamente para o resultado crescer.</p></div>
-</div></div></section>
+    <!-- Mockup ilustrativo -->
+    <div class="reveal relative mx-auto w-full max-w-md" style="transition-delay:.15s" aria-hidden="true">
+      <div class="absolute -inset-4 rounded-[2rem] bg-gradient-to-tr from-brand/30 to-go/20 blur-2xl"></div>
+      <div class="glass relative rounded-3xl bg-panel/70 p-5 shadow-2xl">
+        <div class="flex items-center justify-between text-xs text-gray-500">
+          <span class="flex gap-1.5"><span class="h-2.5 w-2.5 rounded-full bg-red-400/80"></span><span class="h-2.5 w-2.5 rounded-full bg-yellow-400/80"></span><span class="h-2.5 w-2.5 rounded-full bg-go/80"></span></span>
+          <span>Painel da loja (exemplo ilustrativo)</span>
+        </div>
+        <div class="mt-5">
+          <p class="text-xs text-gray-400">Vendas de hoje</p>
+          <p class="text-3xl font-extrabold">R$ 4.280,00</p>
+          <div class="mt-4 flex h-20 items-end gap-2">
+            <span class="w-full rounded bg-brand/40" style="height:35%"></span><span class="w-full rounded bg-brand/50" style="height:50%"></span><span class="w-full rounded bg-brand/60" style="height:42%"></span><span class="w-full rounded bg-brand/70" style="height:68%"></span><span class="w-full rounded bg-brand/80" style="height:58%"></span><span class="w-full rounded bg-brand" style="height:82%"></span><span class="w-full rounded bg-gold" style="height:100%"></span>
+          </div>
+        </div>
+        <div class="mt-5 grid grid-cols-3 gap-3 text-center text-xs">
+          <div class="rounded-2xl bg-white/5 p-3"><i data-lucide="message-circle" class="mx-auto h-5 w-5 text-go"></i><p class="mt-2 font-semibold">WhatsApp</p><p class="text-gray-400">resposta 24h</p></div>
+          <div class="rounded-2xl bg-white/5 p-3"><i data-lucide="map-pin" class="mx-auto h-5 w-5 text-brand"></i><p class="mt-2 font-semibold">Google</p><p class="text-gray-400">clientes novos</p></div>
+          <div class="rounded-2xl bg-white/5 p-3"><i data-lucide="qr-code" class="mx-auto h-5 w-5 text-gold"></i><p class="mt-2 font-semibold">Pix</p><p class="text-gray-400">na maquininha</p></div>
+        </div>
+      </div>
+      <div class="float glass absolute -right-2 -top-6 flex items-center gap-3 rounded-2xl bg-ink/85 px-4 py-3 sm:-right-8">
+        <i data-lucide="circle-check" class="h-7 w-7 text-go"></i>
+        <div><p class="text-sm font-bold">Pix aprovado</p><p class="text-xs text-gray-400">R$ 89,90</p></div>
+      </div>
+      <div class="float glass absolute -bottom-7 -left-2 flex max-w-[15rem] items-center gap-3 rounded-2xl bg-ink/85 px-4 py-3 sm:-left-8" style="animation-delay:1.2s">
+        <svg class="h-6 w-6 shrink-0 text-go"><use href="#wa"/></svg>
+        <p class="text-xs text-gray-200">Olá! Posso ajudar com o seu pedido?</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section class="sec dgw" id="diagnostico"><div class="wrap">
-<div class="dgh"><h2 class="rv">Qual é a nota digital da sua empresa?</h2><p class="lead rv">Responda 5 perguntas rápidas e receba na hora o seu diagnóstico e o próximo passo para destravar o crescimento online.</p></div>
-<div class="dg" id="dg"></div>
-</div></section>
+<!-- C. CONTRASTE -->
+<section id="diferencial" class="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 sm:py-24">
+  <h2 class="reveal mx-auto max-w-3xl text-center text-3xl font-extrabold leading-tight sm:text-4xl">Pare de perder tempo com processos manuais e anúncios que não convertem</h2>
+  <div class="mt-12 grid gap-6 md:grid-cols-2">
+    <div class="reveal glass rounded-3xl border-red-500/20 p-7">
+      <h3 class="flex items-center gap-2 text-lg font-bold text-red-300"><i data-lucide="circle-x" class="h-6 w-6"></i>Como a maioria opera</h3>
+      <ul class="mt-6 space-y-4 text-gray-300">
+        <li class="flex gap-3"><i data-lucide="x" class="mt-0.5 h-5 w-5 shrink-0 text-red-400"></i>Maquininha solta, com valor digitado errado</li>
+        <li class="flex gap-3"><i data-lucide="x" class="mt-0.5 h-5 w-5 shrink-0 text-red-400"></i>Pedidos anotados no papel</li>
+        <li class="flex gap-3"><i data-lucide="x" class="mt-0.5 h-5 w-5 shrink-0 text-red-400"></i>Demora para responder no WhatsApp</li>
+        <li class="flex gap-3"><i data-lucide="x" class="mt-0.5 h-5 w-5 shrink-0 text-red-400"></i>Dependência apenas do movimento da rua</li>
+      </ul>
+    </div>
+    <div class="reveal glass rounded-3xl border-go/40 bg-go/5 p-7 shadow-[0_0_60px_-20px_rgba(16,185,129,.5)]" style="transition-delay:.1s">
+      <h3 class="flex items-center gap-2 text-lg font-bold text-go"><i data-lucide="circle-check" class="h-6 w-6"></i>Operação com a MF Soluções</h3>
+      <ul class="mt-6 space-y-4 text-gray-100">
+        <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-go"></i>Caixa ágil com Pix integrado direto na maquininha</li>
+        <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-go"></i>Atendimento automático 24h no WhatsApp</li>
+        <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-go"></i>Clientes novos chegando pelo Google</li>
+        <li class="flex gap-3"><i data-lucide="check" class="mt-0.5 h-5 w-5 shrink-0 text-go"></i>Gestão simplificada</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-<section class="fin"><div class="wrap">
-<h2 class="rv">Sua concorrência já está se posicionando. E você?</h2>
-<p class="lead rv">Converse agora com a MF Soluções Digitais e descubra como ter uma operação otimizada, automatizada e com resultado em escala.</p>
-<div class="cta"><a class="btn" data-wa="Olá! Quero conversar com a MF Soluções Digitais sobre como crescer minha empresa no digital." href="https://wa.me/5562996464210">Chamar no WhatsApp</a></div>
-</div></section>
+<!-- D. SOLUÇÕES -->
+<section id="solucoes" class="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 sm:py-24">
+  <div class="reveal mx-auto max-w-2xl text-center">
+    <h2 class="text-3xl font-extrabold sm:text-4xl">Dois pilares para a sua empresa vender mais</h2>
+    <p class="mt-4 text-gray-400">Organizamos a loja por dentro e trazemos clientes por fora.</p>
+  </div>
+  <div class="mt-12 grid gap-6 lg:grid-cols-2">
+    <article class="reveal glass rounded-3xl p-7">
+      <p class="text-sm font-semibold text-brand">Frente de Loja</p>
+      <h3 class="mt-1 text-xl font-bold">Infraestrutura e Automação Comercial</h3>
+      <ul class="mt-6 space-y-5">
+        <li class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand/15 text-brand"><i data-lucide="store" class="h-5 w-5"></i></span><div><p class="font-semibold">Sistema PDV e Gestão de Estoque</p><p class="text-sm text-gray-400">Vendas, caixa e estoque em um só lugar, implantados na sua loja.</p></div></li>
+        <li class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand/15 text-brand"><i data-lucide="qr-code" class="h-5 w-5"></i></span><div><p class="font-semibold">Pix e Maquininha Integrados</p><p class="text-sm text-gray-400">O valor sai do sistema direto para o pagamento. Sem digitar, sem erro.</p></div></li>
+        <li class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand/15 text-brand"><i data-lucide="wrench" class="h-5 w-5"></i></span><div><p class="font-semibold">Suporte e Configuração</p><p class="text-sm text-gray-400">Cuidamos da operação digital para você focar em atender.</p></div></li>
+      </ul>
+    </article>
+    <article class="reveal glass rounded-3xl p-7" style="transition-delay:.1s">
+      <p class="text-sm font-semibold text-gold">Crescimento</p>
+      <h3 class="mt-1 text-xl font-bold">Atração e Atendimento</h3>
+      <ul class="mt-6 space-y-5">
+        <li class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-go/15 text-go"><i data-lucide="message-circle" class="h-5 w-5"></i></span><div><p class="font-semibold">Automação de WhatsApp</p><p class="text-sm text-gray-400">Atendimento rápido e organizado, mesmo quando a loja está fechada.</p></div></li>
+        <li class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-go/15 text-go"><i data-lucide="map-pin" class="h-5 w-5"></i></span><div><p class="font-semibold">Posicionamento no Google</p><p class="text-sm text-gray-400">Google Meu Negócio ajustado para atrair clientes da sua região.</p></div></li>
+        <li class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-go/15 text-go"><i data-lucide="megaphone" class="h-5 w-5"></i></span><div><p class="font-semibold">Tráfego Pago</p><p class="text-sm text-gray-400">Anúncios focados em trazer compradores para a loja e para o WhatsApp.</p></div></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- E. COMO FUNCIONA -->
+<section id="como-funciona" class="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 sm:py-24">
+  <h2 class="reveal text-center text-3xl font-extrabold sm:text-4xl">Como funciona, em 3 passos</h2>
+  <ol class="mt-12 grid gap-6 md:grid-cols-3">
+    <li class="reveal glass rounded-3xl p-7"><span class="grad text-5xl font-extrabold">01</span><h3 class="mt-4 text-lg font-bold">Diagnóstico no WhatsApp</h3><p class="mt-2 text-gray-400">Entendemos o tamanho da sua loja e o que trava suas vendas hoje.</p></li>
+    <li class="reveal glass rounded-3xl p-7" style="transition-delay:.1s"><span class="grad text-5xl font-extrabold">02</span><h3 class="mt-4 text-lg font-bold">Implantação e Configuração</h3><p class="mt-2 text-gray-400">Preparamos seu sistema, automações e canais digitais sem dor de cabeça para você.</p></li>
+    <li class="reveal glass rounded-3xl p-7" style="transition-delay:.2s"><span class="grad text-5xl font-extrabold">03</span><h3 class="mt-4 text-lg font-bold">Operação Rodando e Vendendo</h3><p class="mt-2 text-gray-400">Sua equipe treinada, clientes chegando e você com controle total.</p></li>
+  </ol>
+</section>
+
+<!-- F. CTA FINAL -->
+<section class="mx-auto max-w-4xl px-4 py-16 sm:py-24">
+  <div class="reveal glass relative overflow-hidden rounded-[2rem] border-go/30 p-8 text-center sm:p-14">
+    <div class="pointer-events-none absolute -top-24 left-1/2 h-64 w-96 max-w-full -translate-x-1/2 rounded-full bg-go/20 blur-[90px]"></div>
+    <div class="relative">
+      <h2 class="text-3xl font-extrabold sm:text-4xl">Pronto para modernizar a sua empresa?</h2>
+      <p class="mx-auto mt-4 max-w-xl text-gray-300">Clique no botão abaixo e fale diretamente com nossa equipe no WhatsApp. Vamos montar um plano sob medida para a sua operação.</p>
+      <a data-wa="cta" href="https://wa.me/5562996464210" target="_blank" rel="noopener noreferrer" class="btn-go mt-8 w-full px-8 py-4 text-base sm:w-auto"><svg class="h-6 w-6"><use href="#wa"/></svg>Chamar no WhatsApp Agora</a>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 MF Soluções Digitais. Todos os direitos reservados.</span><a href="https://wa.me/5562996464210" data-wa="Olá! Gostaria de mais informações sobre a MF Soluções Digitais.">WhatsApp: (62) 99646-4210</a></div></footer>
-<a class="fab" data-wa="Olá! Vim pelo site e quero falar com a MF Soluções Digitais." href="https://wa.me/5562996464210" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 2C6.5 2 2 6.5 2 12.04c0 1.77.46 3.5 1.34 5.02L2 22l5.07-1.33a10 10 0 0 0 4.97 1.31C17.58 21.98 22 17.5 22 11.96 22 6.46 17.55 2 12.04 2z"/></svg></a>
+<!-- G. RODAPÉ -->
+<footer class="border-t border-white/10 px-4 py-10 text-center text-sm text-gray-400">
+  <img src="logo.webp" alt="MF Soluções Digitais" width="56" height="56" class="mx-auto mb-4 h-14 w-14 rounded-xl">
+  <p>Copyright © 2026 MF Soluções Digitais. Todos os direitos reservados.</p>
+  <p class="mt-1">Atendimento para comércios e empresas.</p>
+  <a data-wa="footer" href="https://wa.me/5562996464210" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 font-semibold text-go hover:underline"><svg class="h-4 w-4"><use href="#wa"/></svg>(62) 99646-4210</a>
+</footer>
 
-<script>
-document.documentElement.classList.add('js');
-const WA='5562996464210',wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
-document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
-const Q=[
-{k:'Google',q:'Como a sua empresa aparece quando alguém pesquisa no Google?',o:['Não aparece','Só quando buscam pelo nome da empresa','Aparece em algumas buscas do meu segmento','Aparece no topo e gera contatos']},
-{k:'Site',q:'Como está o seu site hoje?',o:['Não tenho site','Antigo, lento ou difícil de usar','Bonito, mas gera poucos contatos','Rápido, otimizado e gera leads']},
-{k:'Atendimento',q:'Como funciona o atendimento aos seus clientes?',o:['Tudo manual, no improviso','Organizado, mas depende de pessoas','Tenho respostas automáticas básicas','Automatizado 24h, com funil de vendas']},
-{k:'Redes sociais',q:'Como estão as suas redes sociais?',o:['Paradas ou sem identidade','Posto sem estratégia','Tenho rotina e algum retorno','Estratégia que gera vendas']},
-{k:'Presença em IA',q:'Quando alguém pergunta a uma IA sobre o seu segmento, sua marca é citada?',o:['Nunca testei','Não aparece','Às vezes','Sim, com frequência']}];
-const T=['Estruturar SEO e conteúdo para ranquear nas buscas do seu segmento e gerar contatos todos os dias.','Criar um site rápido e otimizado, desenhado para converter visitantes em clientes.','Automatizar seu atendimento no WhatsApp e redes para responder na hora e nunca perder um lead.','Definir um posicionamento e um calendário estratégico para transformar suas redes em canal de vendas.','Preparar sua marca para ser encontrada e recomendada pelas plataformas de inteligência artificial.'];
-let i=0,a=[];const box=document.getElementById('dg');
-function ask(){const q=Q[i];
-box.innerHTML=`<div class="prog"><i style="width:${i/Q.length*100}%"></i></div><p class="step">Pergunta ${i+1} de ${Q.length}: ${q.k}</p><h3>${q.q}</h3><div class="opts">${q.o.map((t,n)=>`<button data-n="${n}">${t}</button>`).join('')}</div>`;
-box.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{a[i]=+b.dataset.n;i++;i<Q.length?ask():res()})}
-function res(){
-const s=a.reduce((x,y)=>x+y,0),p=Math.round(s/15*100),w=a.indexOf(Math.min(...a)),
-lv=p<=40?['Crítico','Há muito espaço para crescer, e os maiores ganhos estão logo no início.']:p<=70?['Em evolução','Você já tem uma base. Falta integrar tudo para transformar presença em escala.']:['Avançado','Você está à frente. Agora é refinar, automatizar e abrir distância da concorrência.'];
-box.innerHTML=`<div class="res"><div class="score" style="--p:${p}"><b>${p}%</b></div><div style="flex:1;min-width:200px"><p class="step" style="margin:0 0 4px">Seu diagnóstico digital</p><h3>Nível: ${lv[0]}</h3><p>${lv[1]}</p></div></div>
-<div class="bars">${Q.map((q,n)=>`<div><span>${q.k}</span><div class="bar"><i style="width:${Math.max(a[n]/3*100,6)}%"></i></div></div>`).join('')}</div>
-<p class="next"><b>Prioridade número 1:</b> ${T[w]}</p>
-<div class="cap"><input id="nm" placeholder="Seu nome" autocomplete="name"><input id="em" placeholder="Nome da sua empresa" autocomplete="organization"></div>
-<a class="btn" id="go" href="https://wa.me/${WA}" target="_blank" rel="noopener">Receber meu plano no WhatsApp</a><button class="again" id="rs">Refazer diagnóstico</button>`;
-document.getElementById('go').onclick=function(){const n=document.getElementById('nm').value.trim(),e=document.getElementById('em').value.trim();
-this.href=wa(`Olá! Sou ${n||'um visitante'}${e?', da empresa '+e:''}. Fiz o diagnóstico digital no site da MF Soluções Digitais e minha nota foi ${p}% (${lv[0]}). Prioridade: ${Q[w].k}. Quero saber o próximo passo para melhorar minha empresa.`)};
-document.getElementById('rs').onclick=()=>{i=0;a=[];ask()}}
-ask();
-const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12}):null;
-document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('on'));
-</script>
+<!-- H. BOTÃO FLUTUANTE -->
+<a data-wa="float" href="https://wa.me/5562996464210" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" class="pulse-ring fixed bottom-5 right-5 z-50 grid h-14 w-14 place-items-center rounded-full bg-go text-[#04130d] shadow-xl transition hover:scale-110">
+  <svg class="h-7 w-7"><use href="#wa"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
