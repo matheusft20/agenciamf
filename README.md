@@ -1,34 +1,50 @@
-# MF Soluções Digitais — Landing page
+# MF Soluções Digitais — Landing Page
 
-Site estático (HTML + CSS + JS puro). Não precisa de build nem de dependências.
+Landing page estática (HTML + Tailwind CSS compilado). Todos os botões levam ao WhatsApp comercial.
 
 ## Estrutura
 
 ```
-index.html        página completa (estilos e scripts embutidos)
-vercel.json       configuração da Vercel (headers e cleanUrls)
-robots.txt        liberação para buscadores
-assets/           logo, favicon e imagem de compartilhamento
+public/index.html   página (edite textos aqui)
+public/script.js    número e mensagens do WhatsApp, animações de scroll
+public/logo.webp    logo (também usado como favicon)
+src/input.css       estilos customizados + diretivas do Tailwind
+tailwind.config.js  cores e fonte
+vercel.json         build e pasta de saída para a Vercel
 ```
 
-## Deploy na Vercel (via GitHub)
+## Rodar e editar localmente
 
-1. Crie um repositório no GitHub e envie esta pasta:
-   ```bash
-   git init
-   git add .
-   git commit -m "Landing page MF Soluções Digitais"
-   git branch -M main
-   git remote add origin https://github.com/SEU-USUARIO/mf-solucoes-digitais.git
-   git push -u origin main
-   ```
-2. Acesse vercel.com, clique em **Add New → Project** e importe o repositório.
-3. Em **Framework Preset** deixe **Other**. Deixe **Build Command** e **Output Directory** vazios. Clique em **Deploy**.
+```bash
+npm install
+npm run dev      # recompila o CSS a cada alteração
+```
 
-A cada `git push` na branch `main`, a Vercel publica a atualização automaticamente.
+Abra `public/index.html` no navegador. Para gerar o CSS final: `npm run build`.
 
-## Depois do deploy
+## Trocar o número ou as mensagens do WhatsApp
 
-- **Domínio próprio:** Project → Settings → Domains.
-- **Pré-visualização no WhatsApp e redes:** em `index.html`, troque `https://SEU-DOMINIO.vercel.app` na tag `og:image` pelo endereço real do site.
-- **Número do WhatsApp:** está na constante `WA` do script e nos links `https://wa.me/5562996464210` do `index.html`. Troque nos dois lugares se mudar.
+- Número e mensagens por botão: `public/script.js` (`NUM` e `MSG`).
+- Link reserva (usado se o JavaScript estiver desativado) e texto do rodapé: `public/index.html`.
+
+## Publicar no GitHub
+
+```bash
+git init
+git add .
+git commit -m "Landing page MF Soluções Digitais"
+git branch -M main
+git remote add origin https://github.com/SEU-USUARIO/mf-solucoes-landing.git
+git push -u origin main
+```
+
+## Deploy na Vercel
+
+1. Em vercel.com, entre com a conta do GitHub.
+2. **Add New → Project** e importe o repositório.
+3. Deixe "Framework Preset" como **Other**. O `vercel.json` já define `npm run build` e a pasta `public`.
+4. Clique em **Deploy**. A cada `git push` na branch `main`, o site é atualizado sozinho.
+
+Domínio próprio: **Settings → Domains** no projeto da Vercel.
+
+> Atenção: o plano gratuito (Hobby) da Vercel é voltado a uso pessoal e não comercial. Para o site de uma empresa, confira os termos atuais ou use uma alternativa gratuita, como Cloudflare Pages ou Netlify, que funcionam com este mesmo projeto (build `npm run build`, saída `public`).

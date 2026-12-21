@@ -1,0 +1,13 @@
+{
+  "name": "mf-solucoes-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page da MF Soluções Digitais",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./public/styles.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./public/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
